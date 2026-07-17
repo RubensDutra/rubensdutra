@@ -1,176 +1,183 @@
 # Rubens Dutra
 
-**`Desenvolvedor Júnior`**
+**`Desenvolvedor Júnior Backend Java`**
 
-Me chamo Rubens Dutra, tenho 26 anos e sou natural do Maranhão. Concluí os cursos em Licenciatura em Ciências Biológicas pela UEMA e técnico em Automação Industrial pelo IFMA. Atualmente, estou cursando Análise e Desenvolvimento de Sistemas no IFMA. Sou apaixonada por tecnologia.
+Olá! Meu nome é Rubens Dutra, tenho 26 anos e sou natural do Maranhão.
+
+Sou Técnico em Automação Industrial pelo IFMA, Licenciado em Ciências Biológicas pela Universidade Estadual do Maranhão (UEMA) e atualmente curso Análise e Desenvolvimento de Sistemas pelo IFMA.
+
+Tenho interesse em desenvolvimento de software, principalmente na área de **Backend Java**, buscando evoluir meus conhecimentos em Programação Orientada a Objetos, Estruturas de Dados, Banco de Dados, APIs REST e arquitetura de sistemas.
+
+Atualmente desenvolvo projetos utilizando Java, MySQL, Git/GitHub e estou estudando Python voltado para Inteligência Artificial e Ciência de Dados.
+
+---
+
+## 🌎 Onde me encontrar
 
 <p align="left">
-    <a href="https://www.youtube.com/@larissakich?sub_confirmation=1">
-        <img 
-            alt="youtube subscribers" 
-            title="Inscreva-se no meu canal" 
-            src="https://custom-icon-badges.demolab.com/youtube/channel/subscribers/UCo-gJ8RnTn5akHqHvO55DVA?color=%23E05D44&label=Inscreva-se&logo=video&logoColor=white&style=for-the-badge&labelColor=CE4630"
-        />
-    </a>
-    <a href="https://www.youtube.com/@larissakich">
-        <img 
-            alt="youtube views" 
-            title="Vizualizações no YouTube" 
-            src="https://custom-icon-badges.demolab.com/youtube/channel/views/UCo-gJ8RnTn5akHqHvO55DVA?color=%23E1AD0E&logo=eye&logoColor=white&style=for-the-badge&labelColor=C79600"
-        />
-    </a> 
-    <a href="https://github.com/Larissakich?tab=repositories&sort=stargazers">
-        <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/Larissakich?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-        />
-    </a>
-    <a href="https://github.com/Larissakich?tab=followers">
-        <img 
-            alt="Seguidores" 
-            title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/Larissakich?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
-    </a>
+
+<a href="https://github.com/RubensDutra" target="_blank">
+<img 
+src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"
+alt="GitHub"
+/>
+</a>
+
+<a href="https://www.instagram.com/rubens_dutra_/" target="_blank">
+<img 
+src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"
+alt="Instagram"
+/>
+</a>
+
+<a href="https://www.linkedin.com/in/rubens-dutra-5b5607422/" target="_blank">
+<img 
+src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"
+alt="LinkedIn"
+/>
+</a>
+
 </p>
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+# 🤖 Linguagens e Tecnologias
 
 <img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+align="left"
+alt="Java"
+title="Java"
+width="35px"
+style="padding-right:10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg"
 />
+
 <img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+align="left"
+alt="Python"
+title="Python"
+width="35px"
+style="padding-right:10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
 />
+
 <img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
+align="left"
+alt="MySQL"
+title="MySQL"
+width="35px"
+style="padding-right:10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
 />
+
 <img 
-    align="left" 
-    alt="TypeScript"
-    title="TypeScript" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
+align="left"
+alt="Git"
+title="Git"
+width="35px"
+style="padding-right:10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"
 />
+
 <img 
-    align="left" 
-    alt="React"
-    title="React" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
+align="left"
+alt="GitHub"
+title="GitHub"
+width="35px"
+style="padding-right:10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
 />
+
 <img 
-    align="left" 
-    alt="Next.js" 
-    title="Next.js"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" 
+align="left"
+alt="HTML"
+title="HTML"
+width="35px"
+style="padding-right:10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
 />
+
 <img 
-    align="left" 
-    alt="Bootstrap"
-    title="Bootstrap" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Tailwind" 
-    title="Tailwind"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="SASS" 
-    title="SASS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="PHP" 
-    title="PHP"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Laravel" 
-    title="Laravel"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JQuery" 
-    title="JQuery"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jquery/jquery-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
+align="left"
+alt="CSS"
+title="CSS"
+width="35px"
+style="padding-right:10px;"
+src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"
 />
 
 <br/>
 <br/>
 
-### 📊 Estatísticas
+---
+
+# 🚀 Atualmente estudando
+
+- ☕ Java Backend
+- 🧩 Programação Orientada a Objetos (POO)
+- 🔎 Estruturas de Dados e Algoritmos
+- 🌐 Desenvolvimento de APIs REST
+- 🗄️ Banco de Dados SQL
+- 🐙 Git e GitHub
+- 🐍 Python para Inteligência Artificial
+- 👁️ Visão Computacional com OpenCV
+
+---
+
+# 📌 Projetos
+
+## 🏙️ CampusGraph - Sistema de Busca em Grafos
+
+Aplicação desenvolvida em Java para representação de mapas utilizando estruturas de dados em grafos.
+
+Funcionalidades:
+
+- Cadastro de vértices;
+- Representação por matriz de adjacência;
+- Busca em Largura (BFS);
+- Busca em Profundidade (DFS);
+- Interface gráfica utilizando Java Swing.
+
+Tecnologias:
+
+- Java
+- Estruturas de Dados
+- Grafos
+- Git/GitHub
+
+
+---
+
+## 📦 StockManager
+
+Sistema de gerenciamento de estoque desenvolvido em Java aplicando conceitos de:
+
+- Programação Orientada a Objetos;
+- Organização em camadas;
+- Manipulação de dados;
+- Versionamento com Git.
+
+Tecnologias:
+
+- Java
+- MySQL
+- Git
+
+
+---
+
+# 📊 Estatísticas GitHub
 
 <p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=Larissakich&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
+<img 
+align="left"
+height="180"
+src="https://github-readme-stats.vercel.app/api?username=RubensDutra&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
+/>
 
 <img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=larissakich&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
+height="180"
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=RubensDutra&theme=tokyonight&layout=compact&langs_count=8"
+/>
 
 </p>
