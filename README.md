@@ -1,13 +1,10 @@
-# Rubens Dutra
+# 👨‍💻 Rubens Dutra
 
 **`Desenvolvedor Júnior Backend Java`**
 
 Olá! Meu nome é Rubens Dutra, tenho 26 anos e sou natural do Maranhão.
-
 Sou Técnico em Automação Industrial pelo IFMA, Licenciado em Ciências Biológicas pela Universidade Estadual do Maranhão (UEMA) e atualmente curso Análise e Desenvolvimento de Sistemas pelo IFMA.
-
 Tenho interesse em desenvolvimento de software, principalmente na área de **Backend Java**, buscando evoluir meus conhecimentos em Programação Orientada a Objetos, Estruturas de Dados, Banco de Dados, APIs REST e arquitetura de sistemas.
-
 Atualmente desenvolvo projetos utilizando Java, MySQL, Git/GitHub e estou estudando Python voltado para Inteligência Artificial e Ciência de Dados.
 
 ---
