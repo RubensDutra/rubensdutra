@@ -1,4 +1,4 @@
-# 👨‍💻 Rubens Dutra
+# 👨🏻‍💻 Rubens Dutra
 
 **`Desenvolvedor Júnior Backend Java`**
 
